@@ -1,0 +1,23 @@
+body {
+  font-family: sans-serif;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #cccccc;
+  padding: 6px 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #cccccc;
+  font-weight: bold;
+}
+
+tr.parni td {
+  background-color: #fff2cc;
+}
