@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Evidencija troškova</title>
+  <link href="3evidencija.css" rel="stylesheet" />
+</head>
+<body>
+  <h1>Evidencija troškova za izlazak</h1>
+
+  <form id="forma">
+    <label for="naziv">Naziv:</label>
+    <input type="text" id="naziv" name="naziv">
+    <label for="iznos">Iznos (KM):</label>
+    <input type="text" id="iznos" name="iznos" size="8">
+    <input type="button" id="dodaj" value="Dodaj">
+  </form>
+
+  <p id="greska"></p>
+
+  <table id="tabela">
+    <thead>
+      <tr>
+        <th scope="col">Naziv</th>
+        <th scope="col">Iznos (KM)</th>
+      </tr>
+    </thead>
+    <tbody id="stavke">
+      <tr>
+        <td>Gorivo</td>
+        <td>15</td>
+      </tr>
+      <tr>
+        <td>Kuglanje</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Piće</td>
+        <td>10</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <th scope="row" id="zbir-naziv"></th>
+        <td id="zbir-iznos"></td>
+      </tr>
+      <tr>
+        <th scope="row" id="prosjek-naziv">Prosjek po stavci</th>
+        <td id="prosjek"></td>
+      </tr>
+      <tr>
+        <th scope="row" id="najvisi-naziv">Najviši iznos</th>
+        <td id="najvisi"></td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <script src="3evidencija.js"></script>
+</body>
+</html>

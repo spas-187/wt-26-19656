@@ -1,0 +1,26 @@
+body {
+  font-family: sans-serif;
+  width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 8px;
+  border: 1px solid #cccccc;
+  margin-bottom: 6px;
+}
+
+.stavka {
+  cursor: pointer;
+}
+
+.zavrseno {
+  text-decoration: line-through;
+  color: #888888;
+}

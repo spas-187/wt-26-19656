@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Obavijest i pregled</title>
+  <link href="2obavijest.css" rel="stylesheet" />
+</head>
+<body>
+  <h1>Nova obavijest</h1>
+
+  <form id="forma">
+    <label for="naslov">Naslov:</label><br>
+    <input type="text" id="naslov" name="naslov"><br>
+
+    <label for="tekst">Tekst obavijesti:</label><br>
+    <textarea id="tekst" name="tekst" rows="4" cols="40"></textarea><br>
+
+    <p>Kategorija:</p>
+    <input type="radio" id="kat-hitno" name="kategorija" value="Hitno" checked>
+    <label for="kat-hitno">Hitno</label>
+    <input type="radio" id="kat-info" name="kategorija" value="Informacija">
+    <label for="kat-info">Informacija</label><br><br>
+
+    <input type="button" id="pregled-dugme" value="Pregled">
+    <input type="button" id="reset-dugme" value="Vrati formu">
+  </form>
+
+  <p id="greska"></p>
+
+  <h2>Pregled</h2>
+  <div id="pregled">
+    <h3 id="pregled-naslov">Nema pregleda</h3>
+    <p id="pregled-tekst">Popunite formu i kliknite na Pregled.</p>
+    <p id="pregled-kategorija"></p>
+  </div>
+
+  <script src="2obavijest.js"></script>
+</body>
+</html>

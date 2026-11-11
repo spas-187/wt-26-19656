@@ -1,0 +1,16 @@
+body {
+  font-family: sans-serif;
+  width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+#greska {
+  color: #b00020;
+  font-weight: bold;
+}
+
+#pregled {
+  border: 2px solid #cccccc;
+  padding: 10px;
+}
