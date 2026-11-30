@@ -1,1 +1,1 @@
-Repo za laboratorijske vježbe i spirale iz predmeta Web tehnologije 2026/27.
+Repo za laboratorijske vježbe iz predmeta Web tehnologije 2026/27.
