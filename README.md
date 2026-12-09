@@ -1,1 +1,1 @@
-Repo za laboratorijske vježbe iz predmeta Web tehnologije 2026/27.
+LV6 sam bio odsutan pa je urađen samo drugi dio vježbe potreban za prisustvo na LV7.
