@@ -1,0 +1,22 @@
+#okvir {
+    width: 670px;
+    border: 1px solid black;
+}
+
+#meni {
+    padding: 8px;
+    border-bottom: 1px solid black;
+}
+
+#meni a {
+    margin-right: 12px;
+}
+
+#sadrzaj p {
+    margin: 0;
+}
+
+#sadrzaj {
+    padding: 8px;
+    text-align: justify;
+}

@@ -1,0 +1,29 @@
+doctype html
+html(lang="bs")
+  head
+    meta(charset="utf-8")
+    title Nacrt prijedloga aktivnosti
+  body
+    h1 Nacrt prijedloga aktivnosti
+    form
+      label(for="naslov") Naslov:
+      br
+      input(type="text", id="naslov", name="naslov")
+      br
+      label(for="opis") Kratki opis:
+      br
+      input(type="text", id="opis", name="opis", size="60", maxlength="200")
+      br
+      label(for="kategorija") Kategorija:
+      br
+      select(id="kategorija", name="kategorija")
+        option(value="") -- odaberite --
+        option(value="sport") Sport
+        option(value="kultura") Kultura
+        option(value="edukacija") Edukacija
+      br
+      br
+      input(type="button", id="sacuvaj", value="Sačuvaj")
+      input(type="button", id="obrisi", value="Obriši nacrt")
+    p#poruka
+    script(src="nacrt.js")

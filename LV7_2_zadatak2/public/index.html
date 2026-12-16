@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Stanje resursa</title>
+    <link rel="stylesheet" href="stil.css">
+    <script src="skripta.js"></script>
+</head>
+<body>
+    <h1>Stanje resursa</h1>
+
+    <div class="resurs">
+        <h2>Sale</h2>
+        <p id="sale-podaci">-</p>
+        <p id="sale-status">Nije učitano</p>
+    </div>
+
+    <div class="resurs">
+        <h2>Oprema</h2>
+        <p id="oprema-podaci">-</p>
+        <p id="oprema-status">Nije učitano</p>
+    </div>
+
+    <input type="button" id="dugme" value="Osvježi" onclick="osvjezi()">
+</body>
+</html>
