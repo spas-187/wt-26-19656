@@ -1,0 +1,10 @@
+body {
+    width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: verdana;
+}
+
+textarea {
+    font-family: courier;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>LV9 - Zadatak 3</title>
+    <link href="1.3.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Provjera i pronalaženje vremena</h1>
+
+    <h2>Početak aktivnosti</h2>
+    <label for="pocetak">Vrijeme početka (HH:MM):</label><br>
+    <input type="text" id="pocetak" name="pocetak">
+    <input type="button" id="dugmeProvjeri" value="Provjeri">
+    <p id="porukaPocetak"></p>
+
+    <h2>Vremenske oznake u rečenici</h2>
+    <label for="recenica">Rečenica:</label><br>
+    <input type="text" id="recenica" name="recenica" size="60">
+    <input type="button" id="dugmePronadji" value="Pronađi">
+    <p id="porukaRecenica"></p>
+    <table id="rezultati"></table>
+
+    <script src="1.3.js"></script>
+</body>
+</html>
